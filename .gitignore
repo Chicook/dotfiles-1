@@ -6,3 +6,5 @@ terminal/zsh/**/**.zwc.old
 /**/**/private-*
 
 /mac/karabiner-elements/automatic_backups
+config.bat
+node_modules
